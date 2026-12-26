@@ -1,8 +1,11 @@
 # jQuery
 jQuery est une bibliothèque JavaScript libre qui permet d'écrire avec beaucoup moins de code les tâches courantes d'une page web. Elle sert surtout à :
 - sélectionner et modifier des éléments de la page (texte, style, contenu) ;
+
 - réagir aux actions de l'utilisateur, comme un clic ou une saisie ;
+
 - créer des animations, par exemple afficher ou masquer un bloc en fondu ;
+
 - échanger des données avec un serveur sans recharger la page (AJAX).
 
 # Socket.io
